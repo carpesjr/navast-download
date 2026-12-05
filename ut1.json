@@ -1,47 +1,43 @@
 {
- "geradoEm": "2026-12-04T14:50:26Z",
+ "geradoEm": "2026-12-05T15:37:36Z",
  "fonte": "https://maia.usno.navy.mil/ser7/finals2000A.daily",
  "descricao": "ut1MenosUtc = UT1-UTC em segundos, por dia (UTC), do IERS finals2000A.daily",
  "dados": [
   {
-   "data": "2026-11-04",
-   "ut1MenosUtc": -0.058149
-  },
-  {
    "data": "2026-11-05",
-   "ut1MenosUtc": -0.059556
+   "ut1MenosUtc": -0.059555
   },
   {
    "data": "2026-11-06",
-   "ut1MenosUtc": -0.060933
+   "ut1MenosUtc": -0.06093
   },
   {
    "data": "2026-11-07",
-   "ut1MenosUtc": -0.062206
+   "ut1MenosUtc": -0.0622
   },
   {
    "data": "2026-11-08",
-   "ut1MenosUtc": -0.0633
+   "ut1MenosUtc": -0.063301
   },
   {
    "data": "2026-11-09",
-   "ut1MenosUtc": -0.064308
+   "ut1MenosUtc": -0.064304
   },
   {
    "data": "2026-11-10",
-   "ut1MenosUtc": -0.065215
+   "ut1MenosUtc": -0.065212
   },
   {
    "data": "2026-11-11",
-   "ut1MenosUtc": -0.06607
+   "ut1MenosUtc": -0.066065
   },
   {
    "data": "2026-11-12",
-   "ut1MenosUtc": -0.06687
+   "ut1MenosUtc": -0.066864
   },
   {
    "data": "2026-11-13",
-   "ut1MenosUtc": -0.067672
+   "ut1MenosUtc": -0.067669
   },
   {
    "data": "2026-11-14",
@@ -49,63 +45,63 @@
   },
   {
    "data": "2026-11-15",
-   "ut1MenosUtc": -0.069535
+   "ut1MenosUtc": -0.069536
   },
   {
    "data": "2026-11-16",
-   "ut1MenosUtc": -0.070626
+   "ut1MenosUtc": -0.070628
   },
   {
    "data": "2026-11-17",
-   "ut1MenosUtc": -0.071825
+   "ut1MenosUtc": -0.071824
   },
   {
    "data": "2026-11-18",
-   "ut1MenosUtc": -0.073216
+   "ut1MenosUtc": -0.073211
   },
   {
    "data": "2026-11-19",
-   "ut1MenosUtc": -0.074812
+   "ut1MenosUtc": -0.074811
   },
   {
    "data": "2026-11-20",
-   "ut1MenosUtc": -0.076563
+   "ut1MenosUtc": -0.076552
   },
   {
    "data": "2026-11-21",
-   "ut1MenosUtc": -0.078385
+   "ut1MenosUtc": -0.078378
   },
   {
    "data": "2026-11-22",
-   "ut1MenosUtc": -0.080118
+   "ut1MenosUtc": -0.080119
   },
   {
    "data": "2026-11-23",
-   "ut1MenosUtc": -0.081672
+   "ut1MenosUtc": -0.081676
   },
   {
    "data": "2026-11-24",
-   "ut1MenosUtc": -0.082951
+   "ut1MenosUtc": -0.082955
   },
   {
    "data": "2026-11-25",
-   "ut1MenosUtc": -0.084028
+   "ut1MenosUtc": -0.084024
   },
   {
    "data": "2026-11-26",
-   "ut1MenosUtc": -0.085
+   "ut1MenosUtc": -0.084975
   },
   {
    "data": "2026-11-27",
-   "ut1MenosUtc": -0.085954
+   "ut1MenosUtc": -0.085906
   },
   {
    "data": "2026-11-28",
-   "ut1MenosUtc": -0.086951
+   "ut1MenosUtc": -0.086932
   },
   {
    "data": "2026-11-29",
-   "ut1MenosUtc": -0.088111
+   "ut1MenosUtc": -0.088108
   },
   {
    "data": "2026-11-30",
@@ -113,379 +109,383 @@
   },
   {
    "data": "2026-12-01",
-   "ut1MenosUtc": -0.09102
+   "ut1MenosUtc": -0.091019
   },
   {
    "data": "2026-12-02",
-   "ut1MenosUtc": -0.092652
+   "ut1MenosUtc": -0.092645
   },
   {
    "data": "2026-12-03",
-   "ut1MenosUtc": -0.094287
+   "ut1MenosUtc": -0.094292
   },
   {
    "data": "2026-12-04",
-   "ut1MenosUtc": -0.095784
+   "ut1MenosUtc": -0.095841
   },
   {
    "data": "2026-12-05",
-   "ut1MenosUtc": -0.097054
+   "ut1MenosUtc": -0.097166
   },
   {
    "data": "2026-12-06",
-   "ut1MenosUtc": -0.098062
+   "ut1MenosUtc": -0.098228
   },
   {
    "data": "2026-12-07",
-   "ut1MenosUtc": -0.098814
+   "ut1MenosUtc": -0.099048
   },
   {
    "data": "2026-12-08",
-   "ut1MenosUtc": -0.099351
+   "ut1MenosUtc": -0.099672
   },
   {
    "data": "2026-12-09",
-   "ut1MenosUtc": -0.09973
+   "ut1MenosUtc": -0.10016
   },
   {
    "data": "2026-12-10",
-   "ut1MenosUtc": -0.10002
+   "ut1MenosUtc": -0.100584
   },
   {
    "data": "2026-12-11",
-   "ut1MenosUtc": -0.100314
+   "ut1MenosUtc": -0.101013
   },
   {
    "data": "2026-12-12",
-   "ut1MenosUtc": -0.100698
+   "ut1MenosUtc": -0.101511
   },
   {
    "data": "2026-12-13",
-   "ut1MenosUtc": -0.101253
+   "ut1MenosUtc": -0.102126
   },
   {
    "data": "2026-12-14",
-   "ut1MenosUtc": -0.102032
+   "ut1MenosUtc": -0.102911
   },
   {
    "data": "2026-12-15",
-   "ut1MenosUtc": -0.10303
+   "ut1MenosUtc": -0.103913
   },
   {
    "data": "2026-12-16",
-   "ut1MenosUtc": -0.104229
+   "ut1MenosUtc": -0.105119
   },
   {
    "data": "2026-12-17",
-   "ut1MenosUtc": -0.1056
+   "ut1MenosUtc": -0.106475
   },
   {
    "data": "2026-12-18",
-   "ut1MenosUtc": -0.107077
+   "ut1MenosUtc": -0.10793
   },
   {
    "data": "2026-12-19",
-   "ut1MenosUtc": -0.108544
+   "ut1MenosUtc": -0.109402
   },
   {
    "data": "2026-12-20",
-   "ut1MenosUtc": -0.109908
+   "ut1MenosUtc": -0.110768
   },
   {
    "data": "2026-12-21",
-   "ut1MenosUtc": -0.111086
+   "ut1MenosUtc": -0.11194
   },
   {
    "data": "2026-12-22",
-   "ut1MenosUtc": -0.112034
+   "ut1MenosUtc": -0.112887
   },
   {
    "data": "2026-12-23",
-   "ut1MenosUtc": -0.112801
+   "ut1MenosUtc": -0.113642
   },
   {
    "data": "2026-12-24",
-   "ut1MenosUtc": -0.113496
+   "ut1MenosUtc": -0.114318
   },
   {
    "data": "2026-12-25",
-   "ut1MenosUtc": -0.114254
+   "ut1MenosUtc": -0.115074
   },
   {
    "data": "2026-12-26",
-   "ut1MenosUtc": -0.115183
+   "ut1MenosUtc": -0.116032
   },
   {
    "data": "2026-12-27",
-   "ut1MenosUtc": -0.116326
+   "ut1MenosUtc": -0.117238
   },
   {
    "data": "2026-12-28",
-   "ut1MenosUtc": -0.117663
+   "ut1MenosUtc": -0.118642
   },
   {
    "data": "2026-12-29",
-   "ut1MenosUtc": -0.119108
+   "ut1MenosUtc": -0.120141
   },
   {
    "data": "2026-12-30",
-   "ut1MenosUtc": -0.120541
+   "ut1MenosUtc": -0.121616
   },
   {
    "data": "2026-12-31",
-   "ut1MenosUtc": -0.121857
+   "ut1MenosUtc": -0.122959
   },
   {
    "data": "2027-01-01",
-   "ut1MenosUtc": -0.122981
+   "ut1MenosUtc": -0.124103
   },
   {
    "data": "2027-01-02",
-   "ut1MenosUtc": -0.123881
+   "ut1MenosUtc": -0.125015
   },
   {
    "data": "2027-01-03",
-   "ut1MenosUtc": -0.12456
+   "ut1MenosUtc": -0.1257
   },
   {
    "data": "2027-01-04",
-   "ut1MenosUtc": -0.12505
+   "ut1MenosUtc": -0.126189
   },
   {
    "data": "2027-01-05",
-   "ut1MenosUtc": -0.125399
+   "ut1MenosUtc": -0.126532
   },
   {
    "data": "2027-01-06",
-   "ut1MenosUtc": -0.125667
+   "ut1MenosUtc": -0.126797
   },
   {
    "data": "2027-01-07",
-   "ut1MenosUtc": -0.125924
+   "ut1MenosUtc": -0.127054
   },
   {
    "data": "2027-01-08",
-   "ut1MenosUtc": -0.126241
+   "ut1MenosUtc": -0.127376
   },
   {
    "data": "2027-01-09",
-   "ut1MenosUtc": -0.126682
+   "ut1MenosUtc": -0.127821
   },
   {
    "data": "2027-01-10",
-   "ut1MenosUtc": -0.127291
+   "ut1MenosUtc": -0.128434
   },
   {
    "data": "2027-01-11",
-   "ut1MenosUtc": -0.128082
+   "ut1MenosUtc": -0.129235
   },
   {
    "data": "2027-01-12",
-   "ut1MenosUtc": -0.129052
+   "ut1MenosUtc": -0.130212
   },
   {
    "data": "2027-01-13",
-   "ut1MenosUtc": -0.130167
+   "ut1MenosUtc": -0.13133
   },
   {
    "data": "2027-01-14",
-   "ut1MenosUtc": -0.131368
+   "ut1MenosUtc": -0.132533
   },
   {
    "data": "2027-01-15",
-   "ut1MenosUtc": -0.132582
+   "ut1MenosUtc": -0.133746
   },
   {
    "data": "2027-01-16",
-   "ut1MenosUtc": -0.133723
+   "ut1MenosUtc": -0.134884
   },
   {
    "data": "2027-01-17",
-   "ut1MenosUtc": -0.134716
+   "ut1MenosUtc": -0.135871
   },
   {
    "data": "2027-01-18",
-   "ut1MenosUtc": -0.135516
+   "ut1MenosUtc": -0.13666
   },
   {
    "data": "2027-01-19",
-   "ut1MenosUtc": -0.136138
+   "ut1MenosUtc": -0.137265
   },
   {
    "data": "2027-01-20",
-   "ut1MenosUtc": -0.136662
+   "ut1MenosUtc": -0.137768
   },
   {
    "data": "2027-01-21",
-   "ut1MenosUtc": -0.137218
+   "ut1MenosUtc": -0.138305
   },
   {
    "data": "2027-01-22",
-   "ut1MenosUtc": -0.137949
+   "ut1MenosUtc": -0.139024
   },
   {
    "data": "2027-01-23",
-   "ut1MenosUtc": -0.138957
+   "ut1MenosUtc": -0.140022
   },
   {
    "data": "2027-01-24",
-   "ut1MenosUtc": -0.140257
+   "ut1MenosUtc": -0.14132
   },
   {
    "data": "2027-01-25",
-   "ut1MenosUtc": -0.141776
+   "ut1MenosUtc": -0.142842
   },
   {
    "data": "2027-01-26",
-   "ut1MenosUtc": -0.143383
+   "ut1MenosUtc": -0.144451
   },
   {
    "data": "2027-01-27",
-   "ut1MenosUtc": -0.144931
+   "ut1MenosUtc": -0.146002
   },
   {
    "data": "2027-01-28",
-   "ut1MenosUtc": -0.146307
+   "ut1MenosUtc": -0.147383
   },
   {
    "data": "2027-01-29",
-   "ut1MenosUtc": -0.147453
+   "ut1MenosUtc": -0.148532
   },
   {
    "data": "2027-01-30",
-   "ut1MenosUtc": -0.148361
+   "ut1MenosUtc": -0.149442
   },
   {
    "data": "2027-01-31",
-   "ut1MenosUtc": -0.14906
+   "ut1MenosUtc": -0.150143
   },
   {
    "data": "2027-02-01",
-   "ut1MenosUtc": -0.149602
+   "ut1MenosUtc": -0.150682
   },
   {
    "data": "2027-02-02",
-   "ut1MenosUtc": -0.150051
+   "ut1MenosUtc": -0.151127
   },
   {
    "data": "2027-02-03",
-   "ut1MenosUtc": -0.150482
+   "ut1MenosUtc": -0.15155
   },
   {
    "data": "2027-02-04",
-   "ut1MenosUtc": -0.150968
+   "ut1MenosUtc": -0.15203
   },
   {
    "data": "2027-02-05",
-   "ut1MenosUtc": -0.151576
+   "ut1MenosUtc": -0.152634
   },
   {
    "data": "2027-02-06",
-   "ut1MenosUtc": -0.15236
+   "ut1MenosUtc": -0.153413
   },
   {
    "data": "2027-02-07",
-   "ut1MenosUtc": -0.153347
+   "ut1MenosUtc": -0.154394
   },
   {
    "data": "2027-02-08",
-   "ut1MenosUtc": -0.154534
+   "ut1MenosUtc": -0.155576
   },
   {
    "data": "2027-02-09",
-   "ut1MenosUtc": -0.155883
+   "ut1MenosUtc": -0.156925
   },
   {
    "data": "2027-02-10",
-   "ut1MenosUtc": -0.15733
+   "ut1MenosUtc": -0.158378
   },
   {
    "data": "2027-02-11",
-   "ut1MenosUtc": -0.158799
+   "ut1MenosUtc": -0.159851
   },
   {
    "data": "2027-02-12",
-   "ut1MenosUtc": -0.160205
+   "ut1MenosUtc": -0.161258
   },
   {
    "data": "2027-02-13",
-   "ut1MenosUtc": -0.16147
+   "ut1MenosUtc": -0.162526
   },
   {
    "data": "2027-02-14",
-   "ut1MenosUtc": -0.162549
+   "ut1MenosUtc": -0.163605
   },
   {
    "data": "2027-02-15",
-   "ut1MenosUtc": -0.163438
+   "ut1MenosUtc": -0.164495
   },
   {
    "data": "2027-02-16",
-   "ut1MenosUtc": -0.164191
+   "ut1MenosUtc": -0.165253
   },
   {
    "data": "2027-02-17",
-   "ut1MenosUtc": -0.16492
+   "ut1MenosUtc": -0.165987
   },
   {
    "data": "2027-02-18",
-   "ut1MenosUtc": -0.165764
+   "ut1MenosUtc": -0.166834
   },
   {
    "data": "2027-02-19",
-   "ut1MenosUtc": -0.166847
+   "ut1MenosUtc": -0.167921
   },
   {
    "data": "2027-02-20",
-   "ut1MenosUtc": -0.168235
+   "ut1MenosUtc": -0.169312
   },
   {
    "data": "2027-02-21",
-   "ut1MenosUtc": -0.169907
+   "ut1MenosUtc": -0.170984
   },
   {
    "data": "2027-02-22",
-   "ut1MenosUtc": -0.171761
+   "ut1MenosUtc": -0.172834
   },
   {
    "data": "2027-02-23",
-   "ut1MenosUtc": -0.173649
+   "ut1MenosUtc": -0.174716
   },
   {
    "data": "2027-02-24",
-   "ut1MenosUtc": -0.175425
+   "ut1MenosUtc": -0.176488
   },
   {
    "data": "2027-02-25",
-   "ut1MenosUtc": -0.176992
+   "ut1MenosUtc": -0.17805
   },
   {
    "data": "2027-02-26",
-   "ut1MenosUtc": -0.178311
+   "ut1MenosUtc": -0.179364
   },
   {
    "data": "2027-02-27",
-   "ut1MenosUtc": -0.179398
+   "ut1MenosUtc": -0.180446
   },
   {
    "data": "2027-02-28",
-   "ut1MenosUtc": -0.180301
+   "ut1MenosUtc": -0.181344
   },
   {
    "data": "2027-03-01",
-   "ut1MenosUtc": -0.181083
+   "ut1MenosUtc": -0.182123
   },
   {
    "data": "2027-03-02",
-   "ut1MenosUtc": -0.181812
+   "ut1MenosUtc": -0.182857
   },
   {
    "data": "2027-03-03",
-   "ut1MenosUtc": -0.182564
+   "ut1MenosUtc": -0.183615
   },
   {
    "data": "2027-03-04",
-   "ut1MenosUtc": -0.183407
+   "ut1MenosUtc": -0.184469
+  },
+  {
+   "data": "2027-03-05",
+   "ut1MenosUtc": -0.185474
   }
  ]
 }
